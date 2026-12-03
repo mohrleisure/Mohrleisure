@@ -80,4 +80,12 @@ On August 28, 2026, we got married at The Hall on Dragon in Dallas's Design Dist
     </div>
   </a>
 
+  <a href="/wedding/rehearsal-dinner/" style="display:block;text-decoration:none;color:inherit;border-radius:10px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.10);">
+    <img src="/images/wedding-rehearsal-dinner-172.webp" alt="Rehearsal Dinner" style="width:100%;aspect-ratio:1;object-fit:cover;display:block;margin:0;" />
+    <div style="padding:0.75em 1em 0.9em;background:var(--paper);">
+      <strong style="font-family:var(--font-display,Georgia,serif);font-size:1.05em;">Rehearsal Dinner</strong>
+      <span style="display:block;font-size:0.8em;color:rgb(var(--gray));margin-top:0.2em;">172 photos →</span>
+    </div>
+  </a>
+
 </div>
